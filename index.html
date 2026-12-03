@@ -1,0 +1,140 @@
+<!DOCTYPE html> // WAIT FOR THE DOM TO LOAD
+document.addEventListener("DOMContentLoaded", function() {
+    
+    // SMOOTH SCROLLING FOR THE CTA BUTTON
+    const ctaButton = document.querySelector('.cta-button');
+    
+    if (ctaButton) {
+        ctaButton.addEventListener('click', function(e) {
+            e.preventDefault(); 
+            
+            const targetId = this.getAttribute('href');
+            const targetSection = document.querySelector(targetId);
+            
+            if (targetSection) {
+                targetSection.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    }
+    
+    console.log("水電道冷氣渠務維修工程公司 - 網頁展示載入成功。");
+});
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水電道冷氣渠務維修工程公司</title>
+    <!-- Google Font for English & Fallback for Chinese -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="company-name">
+                <h1>水電道冷氣渠務維修工程公司</h1>
+                <p class="subtitle">專業維修 · 值得信賴</p>
+            </div>
+            <div class="rating-badge">
+                <span class="stars">★★★★★</span>
+                <span class="rating-text">香港 4.9 星高評分 (65 個真實評價)</span>
+            </div>
+            <a href="#services" class="cta-button">查看服務範圍</a>
+        </div>
+    </header>
+
+    <!-- QUICK INFO BANNER -->
+    <section class="info-banner">
+        <div class="info-item">
+            <i class="fa-regular fa-clock"></i>
+            <span>24小時營業</span>
+        </div>
+        <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>香港葵涌區</span>
+        </div>
+        <div class="info-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>+852 6282 7699</span>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <h2>我們的專業服務</h2>
+        <p class="section-desc">為住宅及商業客戶提供全面工程解決方案</p>
+        
+        <div class="grid-container">
+            <!-- Service 1: Plumbing -->
+            <div class="service-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?q=80&w=600&auto=format&fit=crop" alt="渠務及水管維修">
+                </div>
+                <div class="card-content">
+                    <h3>渠務及水管維修</h3>
+                    <p>專業處理洗手盆、去水管及各類洗手間水廁阻塞與損壞問題。</p>
+                </div>
+            </div>
+
+            <!-- Service 2: Electrical -->
+            <div class="service-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=600&auto=format&fit=crop" alt="電力工程及維修">
+                </div>
+                <div class="card-content">
+                    <h3>電力工程及維修</h3>
+                    <p>由專業師傅安全處理家居總電錶、電箱及各項電力線路維修。</p>
+                </div>
+            </div>
+
+            <!-- Service 3: AC -->
+            <div class="service-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=600&auto=format&fit=crop" alt="冷氣工程及保養">
+                </div>
+                <div class="card-content">
+                    <h3>冷氣工程及保養</h3>
+                    <p>提供冷氣機安裝、深層清洗、保養維修及緊急故障排除服務。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+        <h2>立即聯絡我們</h2>
+        <p>24小時緊急支援 · 隨時為您服務</p>
+        
+        <div class="contact-details">
+            <div class="contact-box">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <h4>公司地址</h4>
+                <p>香港新界葵涌葵豐街<br>
+                   業成工業大廈 A 座 U015 室<br>
+                   (PROFIT INDUSTRIAL BUILDING)</p>
+            </div>
+            
+            <div class="contact-box highlight">
+                <i class="fa-solid fa-phone-volume"></i>
+                <h4>電話 / WHATSAPP</h4>
+                <p class="phone-number">+852 6282 7699</p>
+                <a href="https://wa.me/85262827699" target="_blank" class="whatsapp-btn">
+                    <i class="fa-brands fa-whatsapp"></i> 立即 WHATSAPP 查詢
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 水電道冷氣渠務維修工程公司 版權所有。</p>
+    </footer>
+
+</body>
+</html>
